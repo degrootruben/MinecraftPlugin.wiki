@@ -1,5 +1,5 @@
 ### Welcome to the BasicCoolPlugin wiki!
-On this wiki I'll explain the commands and events which are in this plugin.
+On this wiki I'll explain this plugin:
 
 
 [Commands](https://github.com/47b3n/MinecraftPlugin/wiki/Commands):
@@ -9,4 +9,5 @@ On this wiki I'll explain the commands and events which are in this plugin.
 - gm
 - goto
 
-Commands
+<h3><a name="exactline">Commands</a></h3>
+
