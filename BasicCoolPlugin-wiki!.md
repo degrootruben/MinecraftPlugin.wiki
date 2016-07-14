@@ -26,6 +26,7 @@ The command /gm changes the gamemode of the player who used the command.
 - /gm 1 sets the gamemode to creative.
 - /gm 2 sets the gamemode to adventure.
 - /gm 3 sets the gamemode to spectator.
+
 After that it shows you a message saying 'Changed gamemode to (gamemode)!'.
 
 <h3><a name="goto">Goto</a></h3>
