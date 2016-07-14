@@ -1,4 +1,4 @@
-Welcome to the BasicCoolPlugin wiki!
+# Welcome to the BasicCoolPlugin wiki!
 On this wiki I'll explain the commands and events which are in this plugin.
 
 
@@ -8,3 +8,5 @@ On this wiki I'll explain the commands and events which are in this plugin.
 - day
 - gm
 - goto
+
+Commands
