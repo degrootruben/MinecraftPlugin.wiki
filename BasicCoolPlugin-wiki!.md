@@ -1,9 +1,9 @@
 <h2><a name="commands">Commands</h2></a>
 - [basickit](https://github.com/47b3n/MinecraftPlugin/wiki/BasicCoolPlugin-wiki!#basickit)
 - [clrinv](https://github.com/47b3n/MinecraftPlugin/wiki/BasicCoolPlugin-wiki!#clrinv)
-- day
-- gm
-- goto
+- [day](https://github.com/47b3n/MinecraftPlugin/wiki/BasicCoolPlugin-wiki!#day)
+- [gm](https://github.com/47b3n/MinecraftPlugin/wiki/BasicCoolPlugin-wiki!#gm)
+- [goto](https://github.com/47b3n/MinecraftPlugin/wiki/BasicCoolPlugin-wiki!#goto)
 
 If a command is succesfully completed it shows a light purple message.
 If it isn't succesfully completed it will show a red message.
