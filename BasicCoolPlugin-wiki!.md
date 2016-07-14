@@ -34,6 +34,7 @@ The command /goto opens a menu where you can click on an item
 which the teleports to the location which belongs to that item.
 After that it shows you a message saying 'You have been teleported to (location)!'.
 
-## Events
+<h2><a name="events">Events</h2></a>
+
 
 
