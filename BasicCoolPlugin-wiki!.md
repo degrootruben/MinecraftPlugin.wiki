@@ -34,7 +34,10 @@ The command /goto opens a menu where you can click on an item
 which the teleports to the location which belongs to that item.
 After that it shows you a message saying 'You have been teleported to (location)!'.
 
-<h2><a name="events">Events</h2></a>
 
+<h2><a name="events">Events</h2></a>
+<h3> When players join the server </h3>
+When a player joins the server a message in the chat is shown.
+You can edit this file in ```plugins/BasicCoolPlugin/config.yml``` under ```WelcomeMessage```
 
 
