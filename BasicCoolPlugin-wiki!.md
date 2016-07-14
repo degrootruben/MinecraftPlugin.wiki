@@ -4,6 +4,7 @@
 - day
 - gm
 - goto
+
 If a command is succesfully completed it shows a light purple message.
 If it isn't completed succesfully it will show a red message.
 
